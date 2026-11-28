@@ -5,10 +5,11 @@ import Teachers from '../components/Teachers'
 import DailyQuote from '../components/DailyQuote'
 import GalleryLanding from '../components/GalleryLanding'
 import UpcomingEvents from '../components/UpcomingEvents'
+import Layout from '../components/Layout'
 
 export default function Landing() {
   return (
-    <main>
+    <Layout>
       <HeroLanding />
       <AboutUsLanding />
       <TherapiesLanding />
@@ -16,6 +17,6 @@ export default function Landing() {
       <DailyQuote />
       <GalleryLanding />
       <UpcomingEvents />
-    </main>
+    </Layout>
   )
 }
