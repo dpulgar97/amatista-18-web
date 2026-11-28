@@ -37,7 +37,7 @@ export default function Teachers() {
   return (
     <section
       aria-labelledby="teachers-heading"
-      className="bg-[#f7f4ed] px-5 py-16 text-[#3b3436] sm:px-10 sm:py-20 lg:px-14 lg:py-24"
+      className="bg-[#f7f4ed] px-5 py-10 text-[#3b3436] sm:px-10 sm:py-12 lg:px-14 lg:py-14"
     >
       <div className="mx-auto w-full max-w-[1140px]">
         <header className="mb-10 text-center sm:mb-[58px]">

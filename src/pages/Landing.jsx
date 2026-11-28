@@ -2,6 +2,8 @@ import HeroLanding from '../components/HeroLanding'
 import AboutUsLanding from '../components/AboutUsLanding'
 import TherapiesLanding from '../components/TherapiesLanding'
 import Teachers from '../components/Teachers'
+import DailyQuote from '../components/DailyQuote'
+import GalleryLanding from '../components/GalleryLanding'
 
 export default function Landing() {
   return (
@@ -10,6 +12,8 @@ export default function Landing() {
       <AboutUsLanding />
       <TherapiesLanding />
       <Teachers />
+      <DailyQuote />
+      <GalleryLanding />
     </main>
   )
 }
