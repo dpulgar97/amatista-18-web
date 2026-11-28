@@ -4,6 +4,7 @@ import TherapiesLanding from '../components/TherapiesLanding'
 import Teachers from '../components/Teachers'
 import DailyQuote from '../components/DailyQuote'
 import GalleryLanding from '../components/GalleryLanding'
+import UpcomingEvents from '../components/UpcomingEvents'
 
 export default function Landing() {
   return (
@@ -14,6 +15,7 @@ export default function Landing() {
       <Teachers />
       <DailyQuote />
       <GalleryLanding />
+      <UpcomingEvents />
     </main>
   )
 }
